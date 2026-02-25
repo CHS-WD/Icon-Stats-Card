@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Icon + Stats Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <h1>Neon Falcons Esports</h1>
+      <p class="subtitle">
+        Welcome to the Neon Falcons profile card. Check out our custom icons and season stats below.
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>Team Icons</h2>
+      <div class="icon-row">
+
+        <!-- SVG ICON 1 (example) -->
+        <div class="icon-card">
+          <svg class="icon" viewBox="0 0 64 64" aria-label="Falcon Badge" role="img">
+            <circle class="icon-fill" cx="32" cy="32" r="22"></circle>
+            <path class="icon-stroke" d="M18 40 L32 18 L46 40 L32 34 Z"></path>
+          </svg>
+          <p>Falcon Badge</p>
+        </div>
+
+        <!-- SVG ICON 2 (example) -->
+        <div class="icon-card">
+          <svg class="icon" viewBox="0 0 64 64" aria-label="Trophy" role="img">
+            <rect class="icon-fill" x="18" y="14" width="28" height="20" rx="4"></rect>
+            <path class="icon-stroke" d="M22 34 V44 H42 V34"></path>
+            <rect class="icon-fill" x="28" y="44" width="8" height="8"></rect>
+          </svg>
+          <p>Trophy</p>
+        </div>
+
+        <!-- SVG ICON 3 (optional - students can add) -->
+        <!-- Copy one icon-card and create your own shapes -->
+
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Season Stats</h2>
+
+      <table class="stats-table">
+        <caption>Neon Falcons 2025–2026 Season Snapshot</caption>
+
+        <thead>
+          <tr>
+            <th scope="col">Category</th>
+            <th scope="col">Value</th>
+            <th scope="col">Notes</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <th scope="row">Matches Played</th>
+            <td>18</td>
+            <td>Regular season</td>
+          </tr>
+          <tr>
+            <th scope="row">Wins</th>
+            <td>12</td>
+            <td>Strong mid-season run</td>
+          </tr>
+          <tr>
+            <th scope="row">Losses</th>
+            <td>6</td>
+            <td>Mostly early season</td>
+          </tr>
+          <tr>
+            <th scope="row">Tournaments</th>
+            <td>3</td>
+            <td>1st, 2nd, 4th</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer class="footer">
+      <p>Made with HTML, CSS, and inline SVG.</p>
+    </footer>
+  </main>
+</body>
+</html>
